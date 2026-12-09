@@ -1,0 +1,71 @@
+<model-viewer src="modelo-placa_HP_2005.glb" ar ar-modes="webxr scene-viewer quick-look" camera-controls tone-mapping="neutral" poster="poster.webp" shadow-intensity="1">
+    <button class="Hotspot" slot="hotspot-1" data-position="0.05184419180672467m 0.40971676773421606m 0.3065574058144735m" data-normal="-0.12411875141642334m 0.9914287467511523m -0.04078695455985551m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Disipador
+        </div>
+    </button><button class="Hotspot" slot="hotspot-2" data-position="-0.15369866638314847m 0.07483244683459139m 0.19935768967615358m" data-normal="-0.7114892756331391m 0.45953131012911985m -0.5316145085210199m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Zócalo</div>
+    </button><button class="Hotspot" slot="hotspot-3" data-position="-0.10748661001440048m 0.08025678575246481m 0.16053512355095864m" data-normal="-0.018347634541600738m 0.9044116687018009m 0.42626622880865433m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Procesador
+        </div>
+    </button><button class="Hotspot" slot="hotspot-4" data-position="0.21211709122284692m 0.1126059153069182m 0.1974028108286513m" data-normal="0.11278457623418336m 0.9868243161020843m -0.11600607101927593m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Conector de alimentación de CPU</div>
+    </button><button class="Hotspot" slot="hotspot-5" data-position="-0.3200486660432122m 0.07870466513681561m -0.024820842759943926m" data-normal="0.14309721921277574m 0.9893252239473089m 0.027546090742212086m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">SLOT DE RAM
+        </div>
+    </button><button class="Hotspot" slot="hotspot-6" data-position="-0.46012683644302654m 0.10605011393340356m 0.15452037783774644m" data-normal="0.03850372129196023m 0.9953389961453847m -0.08841801965079865m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Clip de sujeción de RAM</div>
+    </button><button class="Hotspot" slot="hotspot-7" data-position="-0.007422080787899243m 0.17766517299741252m -0.0416570821370619m" data-normal="-0.17493824015718565m 0.979828475143691m -0.09660627012930603m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Puente norte + disipador</div>
+    </button><button class="Hotspot" slot="hotspot-8" data-position="-0.0321625796816989m 0.10551140917778186m -0.3401787573243149m" data-normal="-0.04043768829485878m 0.9990096380401454m 0.018561693572126996m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Puente sur + disipador</div>
+    </button><button class="Hotspot" slot="hotspot-9" data-position="-0.34781706644468374m 0.10178059942151892m -0.14673306886775747m" data-normal="0.06578390505314297m 0.9964765118039567m 0.05202921543689034m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Conector ATX principal (24 pines)</div>
+    </button><button class="Hotspot" slot="hotspot-10" data-position="0.17731662450681412m 0.1624226468300667m 0.28913115396411043m" data-normal="0.4877336903049143m 0.8717135652838598m -0.04723671709223711m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Fases de alimentación (VRM) de la CPU</div>
+    </button><button class="Hotspot" slot="hotspot-11" data-position="0.16649601387680885m 0.17390424792600223m 0.38926518898129514m" data-normal="0.16345527642844254m 0.9737676668852985m -0.15830004275572376m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Disipadores de la VRM</div>
+    </button><button class="Hotspot" slot="hotspot-12" data-position="0.21268136210972546m 0.10705122665815446m -0.063785589320736m" data-normal="-0.11593332558288702m 0.9842274540247145m 0.13362553185421192m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">PCIe 16</div>
+    </button><button class="Hotspot" slot="hotspot-13" data-position="0.3037919875741564m 0.10928861848377563m -0.09059007992938944m" data-normal="-0.03704577725164585m 0.9585593196424901m 0.28247414238182583m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">PCIe</div>
+    </button><button class="Hotspot" slot="hotspot-14" data-position="0.33868233250606555m 0.12722732319140534m -0.15944179266434413m" data-normal="-0.06984624261964065m 0.99466385844144m 0.07592964574068224m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">PCI</div>
+    </button><button class="Hotspot" slot="hotspot-15" data-position="0.3395461852816815m 0.1279806332078195m -0.24317680404100686m" data-normal="-0.0670876805248493m 0.9934135848941053m 0.0928907555660851m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">PCI</div>
+    </button><button class="Hotspot" slot="hotspot-16" data-position="-0.1563892283702524m 0.08262706068442255m -0.45505303763059485m" data-normal="-0.2565792728786072m 0.9175503585293959m -0.3037571666507022m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">SATA</div>
+    </button><button class="Hotspot" slot="hotspot-17" data-position="-0.3339899104907707m 0.08696221636786695m -0.2559413927481086m" data-normal="-0.006753920551567533m 0.9987358606816199m 0.04981029156436511m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">IDE/PATA</div>
+    </button><button class="Hotspot" slot="hotspot-18" data-position="-0.45108129276024567m 0.08308823597842535m -0.06331534838421674m" data-normal="0.10225002472450596m 0.9892449520502858m 0.10459138246942624m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Disquetera</div>
+    </button><button class="Hotspot" slot="hotspot-19" data-position="0.4267035522204352m 0.07678161762623453m -0.01520693150541133m" data-normal="-0.013384613225115125m 0.9949227961254495m -0.09974708957524277m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">CHIP de Red Ethernet</div>
+    </button><button class="Hotspot" slot="hotspot-20" data-position="0.5263436371877536m 0.1046377654616712m -0.18979093927087626m" data-normal="0.08253483014720348m 0.9016539096527496m 0.42450939803552484m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Header de audio frontal</div>
+    </button><button class="Hotspot" slot="hotspot-21" data-position="-0.11283239928064817m 0.07256365465597495m -0.5715522946153927m" data-normal="0.4985773957936081m 0.3342735438184633m -0.7998010867126336m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Headers panel frontal USB</div>
+    </button><button class="Hotspot" slot="hotspot-22" data-position="0.154404414681055m 0.10022069185372962m 0.5320807863758013m" data-normal="0.09703011544544458m 0.9636323219796981m -0.2489937845261587m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Puerto serie</div>
+    </button><button class="Hotspot" slot="hotspot-23" data-position="0.2370699391062096m 0.17956072095007983m 0.35529564721315443m" data-normal="-0.1934983623249836m 0.9709917533887701m -0.1404756157792221m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Puerto Paralelo</div>
+    </button><button class="Hotspot" slot="hotspot-24" data-position="0.31772730516903414m 0.19657831435578899m 0.22466803358615886m" data-normal="-0.5066619986247948m 0.8588664622808095m 0.07511337509908275m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">USB traseros</div>
+    </button><button class="Hotspot" slot="hotspot-25" data-position="0.3487572974222535m 0.20866755233755932m 0.17603183649425935m" data-normal="-0.10815226204520967m 0.9936686436041933m -0.030425563796046586m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Conector de audio trasero</div>
+    </button><button class="Hotspot" slot="hotspot-26" data-position="0.37731120856155165m 0.1856691543732032m 0.1321112896169289m" data-normal="-0.12814134568963567m 0.9905081070870086m -0.049734146416325495m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Ethernet RJ45 </div>
+    </button><button class="Hotspot" slot="hotspot-27" data-position="0.22281965693655298m 0.08573610316879339m -0.13099669757547483m" data-normal="-0.026480216593762942m 0.9986884275307251m -0.04382034738971291m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">PILA de la BIOS</div>
+    </button><button class="Hotspot" slot="hotspot-28" data-position="0.18932641951912746m 0.06731648281849081m 0.1337135758340024m" data-normal="0.23939026940376948m 0.8744668737099389m -0.42190044524598047m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Header del ventilador</div>
+    </button>
+    <div class="progress-bar hide" slot="progress-bar">
+        <div class="update-bar"></div>
+    </div>
+    <button slot="ar-button" id="ar-button">
+        View in your space
+    </button>
+    <div id="ar-prompt">
+        <img src="https://modelviewer.dev/shared-assets/icons/hand.png">
+    </div>
+</model-viewer>
